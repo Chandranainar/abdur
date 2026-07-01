@@ -1,0 +1,1 @@
+hello . this is a project folder to learn the git
